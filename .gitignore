@@ -1,0 +1,49 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xportedObj/
+/.utmp/
+/.gradle/
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.opendb
+*.VC.db
+*.pidb
+*.code-workspace
+*.DotSettings.user
+/Assets/Plugins/Editor/JetBrains*
+
+# Local files
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
+*.bak
+*.swp
+*.tmp
+*.log
+*~
+
+# Include complete builds
+!/[Bb]uild/
+!/[Bb]uild/**
+!/[Bb]uilds/
+!/[Bb]uilds/**
